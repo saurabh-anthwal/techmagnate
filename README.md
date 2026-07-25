@@ -1,6 +1,5 @@
-# Techmagnate — SERP Task Console
+# Techmagnate — Task
 
-Monorepo for DataForSEO Google Organic task management.
 
 **Author:** Saurabh Anthwal
 
@@ -62,21 +61,3 @@ npm run dev:frontend
 - API: http://localhost:3000  
 - Swagger: http://localhost:3000/api-docs  
 - Health: http://localhost:3000/health  
-
-## Env notes
-
-Never commit real `.env` files. Use:
-
-- `backend/.env.example`
-- `frontend/.env.example`
-
-Development uses **DataForSEO sandbox** (`sandbox.dataforseo.com`), not production.
-
-## Example CSV (bulk upload)
-
-```csv
-keyword,language,location,priority
-react developer,en,2840,1
-seo tools,en,2840,2
-digital marketing,en,2840,1
-```
